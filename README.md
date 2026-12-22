@@ -16,6 +16,7 @@ AI/ML Engineer with a B.S. in Computer Science from Sukkur IBA University (2025)
 | [Vulnerability Detection with GNNs](https://github.com/Ramim-Siddiqui/FYP) | Final-year project: GraphSAGE over C/C++ syntax trees; 93% accuracy on an in-distribution hold-out of Devign functions | PyTorch Geometric, libclang |
 | [Smart Form Filler](https://github.com/Ramim-Siddiqui/smart-form-filler) | Built at Gems Pathways: desktop automation tool that lets you record one data-entry session on any website, then replay it for every row of an Excel sheet, with per-row verification and resumable runs | Python, Playwright, Streamlit |
 | [GitHub Stars Crawler](https://github.com/Ramim-Siddiqui/github-stars-crawler) | GraphQL crawler run by GitHub Actions that stores repository star counts in PostgreSQL | Python, GraphQL, PostgreSQL |
+| [Privacy Guard](https://github.com/Ramim-Siddiqui/privacy-guard) | Windows tray app that watches the webcam, tells the user apart from people behind them and minimizes every window when someone else stays in view; runs offline on a CPU | YOLO11, PyTorch, OpenCV, PySide6 |
 
 More experiments: [ML / DL / AI hub](https://github.com/Ramim-Siddiqui/ML-DL-AI-hub)
 
@@ -24,7 +25,7 @@ More experiments: [ML / DL / AI hub](https://github.com/Ramim-Siddiqui/ML-DL-AI-
 - **Machine learning & AI:** supervised and unsupervised learning, CNN, RNN, LSTM, GNN, transfer learning, Transformers
 - **Applied AI & automation:** generative AI, NLP, document intelligence, voice agents, browser automation (Playwright), workflow automation
 - **LLM frameworks & agents:** LangChain, LangGraph, RAG, Qdrant, sentence-transformers; Gemini, Groq, OpenAI and Ollama APIs
-- **Computer vision:** OpenCV, MediaPipe, ONNX Runtime, face detection and recognition (SCRFD, ArcFace), image segmentation (BiRefNet)
+- **Computer vision:** OpenCV, MediaPipe, ONNX Runtime, YOLO person detection and tracking, face detection and recognition (SCRFD, ArcFace), image segmentation (BiRefNet)
 - **Deep learning:** PyTorch, PyTorch Geometric, Hugging Face Transformers, TensorFlow, Keras
 - **Data science:** pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn
 - **MLOps & deployment:** FastAPI, Flask, MLflow, Docker, Git, GitHub Actions, Linux VPS, Vercel, Hugging Face Spaces
