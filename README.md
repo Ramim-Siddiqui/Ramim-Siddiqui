@@ -37,5 +37,5 @@ More experiments: [ML / DL / AI hub](https://github.com/Ramim-Siddiqui/ML-DL-AI-
 
 - Portfolio: [ramim-siddiqui.vercel.app](https://ramim-siddiqui.vercel.app)
 - Email: [ramimalisiddiqui0@gmail.com](mailto:ramimalisiddiqui0@gmail.com)
-- LinkedIn: [linkedin.com/in/ramim-siddiqui](https://www.linkedin.com/in/ramim-siddiqui)
-- Karachi, Pakistan
+- LinkedIn: [linkedin.com/in/ramim-ali-siddiqui-910404235](https://www.linkedin.com/in/ramim-ali-siddiqui-910404235/)
+- Karachi, Pakistan (open to relocation)
