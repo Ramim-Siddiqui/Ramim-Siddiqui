@@ -28,6 +28,7 @@ More experiments: [ML / DL / AI hub](https://github.com/Ramim-Siddiqui/ML-DL-AI-
 - **Deep learning:** PyTorch, PyTorch Geometric, Hugging Face Transformers, TensorFlow, Keras
 - **Data science:** pandas, NumPy, SciPy, scikit-learn, Matplotlib, Seaborn
 - **MLOps & deployment:** FastAPI, Flask, MLflow, Docker, Git, GitHub Actions, Linux VPS, Vercel, Hugging Face Spaces
+- **AI coding agents:** Claude Code, Codex
 - **Data engineering:** SQL, PostgreSQL, MongoDB, ETL pipelines, Boomi, feature engineering
 - **APIs & integration:** REST APIs, Postman and OData APIs, Laravel portal integration
 - **Cloud:** AWS and GCP (university projects)
